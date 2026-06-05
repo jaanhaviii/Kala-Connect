@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AddScholarshipForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ArtistProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CreateCampaignForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CreateEventForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DonateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OrganizerProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReportsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RoleSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ScholarshipListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIComponents.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UserDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewArtistProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewCampaignForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewEventsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewSingleArtistForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
